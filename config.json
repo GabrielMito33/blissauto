@@ -1,0 +1,22 @@
+{
+    "gabrielsteinhaus345@gmail.com": "gabrielsteinhaus345@gmail.com",
+    "Lizidario1.": "Lizidario1.",
+    "bet_amount": 0.01,
+    "stop_loss_ratio": 0.5,
+    "stop_win_ratio": 2.0,
+    "wait_after_bet": 150,
+    "martingale": 2,
+    "headless": false,
+    "language": "pt",
+    "strategies": {
+        "red": [
+            ["P", "V", "P", "V", "P"],
+            ["P", "P", "P", "P"],
+            ["V", "P", "P", "P"]
+        ],
+        "black": [
+            ["V", "P", "V", "P", "V", "P", "V"],
+            ["V", "V", "V", "V", "V"]
+        ]
+    }
+}

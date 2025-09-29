@@ -1,0 +1,76 @@
+{
+    "strategies_examples": {
+        "conservative": {
+            "description": "Estratégia conservadora - poucas sequências, baixo risco",
+            "red": [
+                ["P", "P", "P", "P"],
+                ["P", "V", "P", "V", "P"]
+            ],
+            "black": [
+                ["V", "V", "V", "V"],
+                ["V", "P", "V", "P", "V"]
+            ]
+        },
+        "moderate": {
+            "description": "Estratégia moderada - equilíbrio entre risco e oportunidade",
+            "red": [
+                ["P", "V", "P", "V", "P"],
+                ["P", "P", "P", "P"],
+                ["V", "P", "P", "P"],
+                ["P", "P", "V", "P", "P"]
+            ],
+            "black": [
+                ["V", "P", "V", "P", "V", "P", "V"],
+                ["V", "V", "V", "V", "V"],
+                ["P", "V", "V", "V"],
+                ["V", "V", "P", "V", "V"]
+            ]
+        },
+        "aggressive": {
+            "description": "Estratégia agressiva - muitas sequências, maior risco",
+            "red": [
+                ["P", "V", "P", "V", "P"],
+                ["P", "P", "P", "P"],
+                ["V", "P", "P", "P"],
+                ["P", "P", "V", "P", "P"],
+                ["P", "V", "P", "P", "V"],
+                ["P", "P", "P", "V", "P", "P"],
+                ["V", "P", "V", "P", "V", "P"]
+            ],
+            "black": [
+                ["V", "P", "V", "P", "V", "P", "V"],
+                ["V", "V", "V", "V", "V"],
+                ["P", "V", "V", "V"],
+                ["V", "V", "P", "V", "V"],
+                ["V", "P", "V", "V", "P"],
+                ["V", "V", "V", "P", "V", "V"],
+                ["P", "V", "P", "V", "P", "V"]
+            ]
+        },
+        "martingale_focused": {
+            "description": "Estratégia focada em martingale - sequências curtas",
+            "red": [
+                ["P", "P"],
+                ["P", "V", "P"],
+                ["V", "P", "P"]
+            ],
+            "black": [
+                ["V", "V"],
+                ["V", "P", "V"],
+                ["P", "V", "V"]
+            ]
+        }
+    },
+    "color_notation": {
+        "V": "Vermelho (Red) - 🔴",
+        "P": "Preto (Black) - ⚫", 
+        "B": "Branco (White) - ⚪"
+    },
+    "usage_instructions": {
+        "1": "Copie as estratégias desejadas para o config.json",
+        "2": "Ajuste bet_amount, stop_loss_ratio e stop_win_ratio conforme sua estratégia",
+        "3": "Para estratégias agressivas, use martingale baixo (1-2)",
+        "4": "Para estratégias conservadoras, pode usar martingale maior (3-4)",
+        "5": "Sempre teste com valores baixos primeiro"
+    }
+}
